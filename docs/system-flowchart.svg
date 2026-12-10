@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="2290" viewBox="0 0 1900 2290" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L12,6 L0,12 Z" fill="#000"/></marker></defs>
+<rect width="1900" height="2290" fill="#fff"/>
+<ellipse cx="950" cy="50" rx="85.0" ry="27.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="56.0" font-size="17" text-anchor="middle" font-weight="bold">Start</text>
+<polygon points="804.0,110.0 1144.0,110.0 1096.0,180.0 756.0,180.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="140.6" font-size="16" text-anchor="middle">Enter ID Number or Email</text>
+<text x="950" y="160.6" font-size="16" text-anchor="middle">and Password</text>
+<rect x="800.0" y="210.0" width="300" height="70" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="250.6" font-size="16" text-anchor="middle">Validate Credentials</text>
+<polygon points="950,300.0 1080.0,365 950,430.0 820.0,365" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="360.8" font-size="15" text-anchor="middle">Valid Credentials</text>
+<text x="950" y="379.8" font-size="15" text-anchor="middle">and Active Account?</text>
+<rect x="1240.0" y="330.0" width="260" height="70" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1370" y="370.6" font-size="16" text-anchor="middle">Display Error Message</text>
+<polygon points="950,470.0 1060.0,520 950,570.0 840.0,520" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="525.2" font-size="15" text-anchor="middle">User Role?</text>
+<polyline points="950.0,77.0 950.0,110.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="950.0,180.0 950.0,210.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="950.0,280.0 950.0,300.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="1080.0,365.0 1240.0,365.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1090.0" y="355.0" font-size="15" font-weight="bold" text-anchor="start">No</text>
+<polyline points="1370.0,330.0 1370.0,145.0 1144.0,145.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="950.0,430.0 950.0,470.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="960.0" y="454.0" font-size="15" font-weight="bold" text-anchor="start">Yes</text>
+<polyline points="840.0,520.0 330.0,520.0 330.0,610.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="720.0" y="510.0" font-size="15" font-weight="bold" text-anchor="start">Faculty</text>
+<polyline points="950.0,570.0 950.0,610.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="960.0" y="592.0" font-size="15" font-weight="bold" text-anchor="start">Librarian</text>
+<polyline points="1060.0,520.0 1650.0,520.0 1650.0,610.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1110.0" y="510.0" font-size="15" font-weight="bold" text-anchor="start">Student</text>
+<rect x="180.0" y="610.0" width="300" height="70" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="330" y="650.6" font-size="16" text-anchor="middle">Faculty Dashboard</text>
+<polygon points="330,715.0 430.0,770 330,825.0 230.0,770" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="330" y="765.8" font-size="15" text-anchor="middle">Select</text>
+<text x="330" y="784.8" font-size="15" text-anchor="middle">Function</text>
+<polyline points="330.0,680.0 330.0,715.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="330.0,825.0 330.0,845.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<polyline points="115.0,845.0 545.0,845.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<polyline points="115.0,845.0 115.0,868.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="330.0,845.0 330.0,868.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="545.0,845.0 545.0,868.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="20.0" y="868.0" width="190" height="74" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="115" y="891.2" font-size="15" text-anchor="middle">Browse / Search</text>
+<text x="115" y="910.2" font-size="15" text-anchor="middle">and Read</text>
+<text x="115" y="929.2" font-size="15" text-anchor="middle">Resources</text>
+<rect x="235.0" y="868.0" width="190" height="74" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="330" y="891.2" font-size="15" text-anchor="middle">Create Class, Add</text>
+<text x="330" y="910.2" font-size="15" text-anchor="middle">Resources, Share</text>
+<text x="330" y="929.2" font-size="15" text-anchor="middle">Link or Code</text>
+<polygon points="471.0,868.0 651.0,868.0 619.0,942.0 439.0,942.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="545" y="890.6" font-size="16" text-anchor="middle">Enter</text>
+<text x="545" y="910.6" font-size="16" text-anchor="middle">Recommendation</text>
+<text x="545" y="930.6" font-size="16" text-anchor="middle">Details</text>
+<ellipse cx="115" cy="1010" rx="55.0" ry="23.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="115" y="1016.0" font-size="17" text-anchor="middle" font-weight="bold">End</text>
+<polyline points="115.0,942.0 115.0,987.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<ellipse cx="330" cy="1010" rx="55.0" ry="23.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="330" y="1016.0" font-size="17" text-anchor="middle" font-weight="bold">End</text>
+<polyline points="330.0,942.0 330.0,987.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="450.0" y="983.0" width="190" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="545" y="1010.8" font-size="15" text-anchor="middle">Submit</text>
+<text x="545" y="1029.8" font-size="15" text-anchor="middle">(Status: Pending)</text>
+<polyline points="545.0,942.0 545.0,983.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="450.0" y="1118.0" width="190" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="545" y="1145.8" font-size="15" text-anchor="middle">Revise and</text>
+<text x="545" y="1164.8" font-size="15" text-anchor="middle">Resubmit</text>
+<polyline points="545.0,1118.0 545.0,1047.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="800.0" y="610.0" width="300" height="70" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="650.6" font-size="16" text-anchor="middle">Librarian Dashboard</text>
+<polygon points="950,710.0 1065.0,770 950,830.0 835.0,770" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="765.8" font-size="15" text-anchor="middle">Pending</text>
+<text x="950" y="784.8" font-size="15" text-anchor="middle">Recommendation?</text>
+<polyline points="950.0,680.0 950.0,710.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="800.0" y="870.0" width="300" height="70" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="910.6" font-size="16" text-anchor="middle">Review Recommendation</text>
+<polyline points="950.0,830.0 950.0,870.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="960.0" y="854.0" font-size="15" font-weight="bold" text-anchor="start">Yes</text>
+<polyline points="640.0,1015.0 720.0,1015.0 720.0,905.0 800.0,905.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polygon points="950,982.0 1060.0,1040 950,1098.0 840.0,1040" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="1035.8" font-size="15" text-anchor="middle">Librarian</text>
+<text x="950" y="1054.8" font-size="15" text-anchor="middle">Decision?</text>
+<polyline points="950.0,940.0 950.0,982.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="840.0,1040.0 700.0,1040.0 700.0,1150.0 640.0,1150.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="828.0" y="1030.0" font-size="15" font-weight="bold" text-anchor="end">Return for Revision</text>
+<rect x="1155.0" y="1012.0" width="170" height="56" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1240" y="1045.2" font-size="15" text-anchor="middle">Status: Rejected</text>
+<polyline points="1060.0,1040.0 1155.0,1040.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1066.0" y="1030.0" font-size="15" font-weight="bold" text-anchor="start">Reject</text>
+<ellipse cx="1240" cy="1125" rx="55.0" ry="23.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1240" y="1131.0" font-size="17" text-anchor="middle" font-weight="bold">End</text>
+<polyline points="1240.0,1068.0 1240.0,1102.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="800.0" y="1148.0" width="300" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="1175.6" font-size="16" text-anchor="middle">Status: For Purchase</text>
+<text x="950" y="1195.6" font-size="16" text-anchor="middle">(Approved)</text>
+<polyline points="950.0,1098.0 950.0,1148.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="960.0" y="1124.0" font-size="15" font-weight="bold" text-anchor="start">Approve</text>
+<rect x="800.0" y="1257.0" width="300" height="56" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="1290.6" font-size="16" text-anchor="middle">Acquire Resource</text>
+<polyline points="950.0,1212.0 950.0,1257.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polygon points="794.0,1360.0 1154.0,1360.0 1106.0,1430.0 746.0,1430.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="1390.6" font-size="16" text-anchor="middle">Enter Resource Details</text>
+<text x="950" y="1410.6" font-size="16" text-anchor="middle">(Title, Author, Year, Type, Course)</text>
+<polyline points="950.0,1313.0 950.0,1360.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="1065.0,770.0 1370.0,770.0 1370.0,1395.0 1154.0,1395.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1077.0" y="760.0" font-size="15" font-weight="bold" text-anchor="start">No</text>
+<polygon points="950,1472.0 1060.0,1530 950,1588.0 840.0,1530" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="1525.8" font-size="15" text-anchor="middle">Resource</text>
+<text x="950" y="1544.8" font-size="15" text-anchor="middle">Format?</text>
+<polyline points="950.0,1430.0 950.0,1472.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="660.0" y="1632.0" width="260" height="56" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="790" y="1665.6" font-size="16" text-anchor="middle">Upload PDF File</text>
+<rect x="980.0" y="1632.0" width="260" height="56" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1110" y="1665.6" font-size="16" text-anchor="middle">Enter External URL</text>
+<polyline points="840.0,1530.0 790.0,1530.0 790.0,1632.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="794.0" y="1520.0" font-size="15" font-weight="bold" text-anchor="start">PDF</text>
+<polyline points="1060.0,1530.0 1110.0,1530.0 1110.0,1632.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1070.0" y="1520.0" font-size="15" font-weight="bold" text-anchor="start">Link</text>
+<rect x="660.0" y="1733.0" width="260" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="790" y="1760.6" font-size="16" text-anchor="middle">Extract PDF Text</text>
+<text x="790" y="1780.6" font-size="16" text-anchor="middle">for Full-Text Search</text>
+<rect x="980.0" y="1737.0" width="260" height="56" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1110" y="1770.6" font-size="16" text-anchor="middle">Store URL</text>
+<polyline points="790.0,1688.0 790.0,1733.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="1110.0,1688.0 1110.0,1737.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="790.0,1797.0 790.0,1830.0 950.0,1830.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<polyline points="1110.0,1793.0 1110.0,1830.0 950.0,1830.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="760.0" y="1858.0" width="380" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="1885.6" font-size="16" text-anchor="middle">Save Metadata and Classification</text>
+<text x="950" y="1905.6" font-size="16" text-anchor="middle">(College, Program, Course)</text>
+<polyline points="950.0,1830.0 950.0,1858.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="760.0" y="1963.0" width="380" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="1990.6" font-size="16" text-anchor="middle">Status: Added to Repository</text>
+<text x="950" y="2010.6" font-size="16" text-anchor="middle">(for recommended resources)</text>
+<polyline points="950.0,1922.0 950.0,1963.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="800.0" y="2068.0" width="300" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="2095.6" font-size="16" text-anchor="middle">Monitor Resources and</text>
+<text x="950" y="2115.6" font-size="16" text-anchor="middle">Generate Reports</text>
+<polyline points="950.0,2027.0 950.0,2068.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<ellipse cx="950" cy="2205" rx="85.0" ry="27.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="950" y="2210.9" font-size="17" text-anchor="middle" font-weight="bold">End</text>
+<polyline points="950.0,2132.0 950.0,2178.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="1500.0" y="610.0" width="300" height="70" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1650" y="650.6" font-size="16" text-anchor="middle">Student Dashboard</text>
+<polygon points="1650,717.0 1765.0,775 1650,833.0 1535.0,775" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1650" y="770.8" font-size="15" text-anchor="middle">Has Class Link</text>
+<text x="1650" y="789.8" font-size="15" text-anchor="middle">or Code?</text>
+<polyline points="1650.0,680.0 1650.0,717.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="1500.0" y="873.0" width="300" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1650" y="900.6" font-size="16" text-anchor="middle">Join Class and View</text>
+<text x="1650" y="920.6" font-size="16" text-anchor="middle">Class Resources</text>
+<polyline points="1650.0,833.0 1650.0,873.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1660.0" y="857.0" font-size="15" font-weight="bold" text-anchor="start">Yes</text>
+<rect x="1500.0" y="998.0" width="300" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1650" y="1025.6" font-size="16" text-anchor="middle">Browse / Search Repository</text>
+<text x="1650" y="1045.6" font-size="16" text-anchor="middle">(Keyword, Filters, Voice)</text>
+<polyline points="1765.0,775.0 1850.0,775.0 1850.0,1030.0 1800.0,1030.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1775.0" y="765.0" font-size="15" font-weight="bold" text-anchor="start">No</text>
+<polyline points="1650.0,937.0 1650.0,998.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polygon points="1650,1110.0 1750.0,1165 1650,1220.0 1550.0,1165" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1650" y="1160.8" font-size="15" text-anchor="middle">Resource</text>
+<text x="1650" y="1179.8" font-size="15" text-anchor="middle">Found?</text>
+<polyline points="1650.0,1062.0 1650.0,1110.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<polyline points="1550.0,1165.0 1460.0,1165.0 1460.0,1030.0 1500.0,1030.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1516.0" y="1155.0" font-size="15" font-weight="bold" text-anchor="start">No</text>
+<polygon points="1650,1245.0 1750.0,1300 1650,1355.0 1550.0,1300" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1650" y="1295.8" font-size="15" text-anchor="middle">Resource</text>
+<text x="1650" y="1314.8" font-size="15" text-anchor="middle">Format?</text>
+<polyline points="1650.0,1220.0 1650.0,1245.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1660.0" y="1244.0" font-size="15" font-weight="bold" text-anchor="start">Yes</text>
+<rect x="1440.0" y="1408.0" width="210" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1545" y="1435.8" font-size="15" text-anchor="middle">View in Protected</text>
+<text x="1545" y="1454.8" font-size="15" text-anchor="middle">View-Only Reader</text>
+<rect x="1680.0" y="1408.0" width="180" height="64" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1770" y="1435.8" font-size="15" text-anchor="middle">Open External</text>
+<text x="1770" y="1454.8" font-size="15" text-anchor="middle">Link</text>
+<polyline points="1550.0,1300.0 1545.0,1300.0 1545.0,1408.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1506.0" y="1290.0" font-size="15" font-weight="bold" text-anchor="start">PDF</text>
+<polyline points="1750.0,1300.0 1770.0,1300.0 1770.0,1408.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="1760.0" y="1290.0" font-size="15" font-weight="bold" text-anchor="start">Link</text>
+<polyline points="1545.0,1472.0 1545.0,1500.0 1650.0,1500.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<polyline points="1770.0,1472.0 1770.0,1500.0 1650.0,1500.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="1540.0" y="1532.0" width="220" height="56" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1650" y="1565.6" font-size="16" text-anchor="middle">Record Access</text>
+<polyline points="1650.0,1500.0 1650.0,1532.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+<ellipse cx="1650" cy="1660" rx="85.0" ry="27.0" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<text x="1650" y="1666.0" font-size="17" text-anchor="middle" font-weight="bold">End</text>
+<polyline points="1650.0,1588.0 1650.0,1633.0" fill="none" stroke="#000" stroke-width="1.6" marker-end="url(#arrow)"/>
+</svg>

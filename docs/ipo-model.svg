@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="909" viewBox="0 0 1920 909" font-family="Arial, Helvetica, sans-serif">
+<rect width="1920" height="909" fill="#fff"/>
+<rect x="30" y="30" width="540" height="839" fill="#fff" stroke="#000" stroke-width="3"/>
+<rect x="30" y="30" width="540" height="80" fill="#5aa0f0" stroke="#000" stroke-width="3"/>
+<text x="300.0" y="83" font-size="38" font-weight="bold" text-anchor="middle">INPUT</text>
+<circle cx="60" cy="143" r="4.5" fill="#000"/>
+<text x="76" y="150" font-size="21">Login Credentials (ID Number or Email</text>
+<text x="76" y="179" font-size="21">and Password)</text>
+<circle cx="60" cy="213" r="4.5" fill="#000"/>
+<text x="76" y="220" font-size="21">Faculty Resource Recommendations and</text>
+<text x="76" y="249" font-size="21">Revised Submissions</text>
+<circle cx="60" cy="283" r="4.5" fill="#000"/>
+<text x="76" y="290" font-size="21">Librarian Decisions and Remarks</text>
+<circle cx="60" cy="324" r="4.5" fill="#000"/>
+<text x="76" y="331" font-size="21">PDF Files or External URLs</text>
+<circle cx="60" cy="365" r="4.5" fill="#000"/>
+<text x="76" y="372" font-size="21">Resource Metadata and Physical Copy</text>
+<text x="76" y="401" font-size="21">Details</text>
+<circle cx="60" cy="435" r="4.5" fill="#000"/>
+<text x="76" y="442" font-size="21">Classification Data (College, Program,</text>
+<text x="76" y="471" font-size="21">Course)</text>
+<circle cx="60" cy="505" r="4.5" fill="#000"/>
+<text x="76" y="512" font-size="21">Class Details and Access Links or Codes</text>
+<circle cx="60" cy="546" r="4.5" fill="#000"/>
+<text x="76" y="553" font-size="21">Announcement Details</text>
+<circle cx="60" cy="587" r="4.5" fill="#000"/>
+<text x="76" y="594" font-size="21">Typed or Spoken Search Keywords and</text>
+<text x="76" y="623" font-size="21">Filters</text>
+<circle cx="60" cy="657" r="4.5" fill="#000"/>
+<text x="76" y="664" font-size="21">Reading and Search Activities</text>
+<polygon points="582,431.5 637,431.5 637,411.5 678,449.5 637,487.5 637,467.5 582,467.5" fill="#fff" stroke="#000" stroke-width="3"/>
+<rect x="690" y="30" width="540" height="839" fill="#fff" stroke="#000" stroke-width="3"/>
+<rect x="690" y="30" width="540" height="80" fill="#5aa0f0" stroke="#000" stroke-width="3"/>
+<text x="960.0" y="83" font-size="38" font-weight="bold" text-anchor="middle">PROCESS</text>
+<circle cx="720" cy="143" r="4.5" fill="#000"/>
+<text x="736" y="150" font-size="21">User Authentication and Role-Based</text>
+<text x="736" y="179" font-size="21">Access Control</text>
+<circle cx="720" cy="213" r="4.5" fill="#000"/>
+<text x="736" y="220" font-size="21">PDF Upload or External-Link</text>
+<text x="736" y="249" font-size="21">Registration and Structured</text>
+<text x="736" y="278" font-size="21">Classification</text>
+<circle cx="720" cy="312" r="4.5" fill="#000"/>
+<text x="736" y="319" font-size="21">PDF Text Extraction for Full-Text</text>
+<text x="736" y="348" font-size="21">Search</text>
+<circle cx="720" cy="382" r="4.5" fill="#000"/>
+<text x="736" y="389" font-size="21">Keyword Search, Filters, and Voice</text>
+<text x="736" y="418" font-size="21">Search</text>
+<circle cx="720" cy="452" r="4.5" fill="#000"/>
+<text x="736" y="459" font-size="21">Protected PDF Viewing, External-Link</text>
+<text x="736" y="488" font-size="21">Access, and Access Logging</text>
+<circle cx="720" cy="522" r="4.5" fill="#000"/>
+<text x="736" y="529" font-size="21">Recommendation Review, Revision,</text>
+<text x="736" y="558" font-size="21">Resubmission, Status and History</text>
+<text x="736" y="587" font-size="21">Tracking</text>
+<circle cx="720" cy="621" r="4.5" fill="#000"/>
+<text x="736" y="628" font-size="21">Related and Personalized Resource</text>
+<text x="736" y="657" font-size="21">Recommendation</text>
+<circle cx="720" cy="691" r="4.5" fill="#000"/>
+<text x="736" y="698" font-size="21">Class Management and Resource Sharing</text>
+<circle cx="720" cy="732" r="4.5" fill="#000"/>
+<text x="736" y="739" font-size="21">Announcement Posting and Notifications</text>
+<circle cx="720" cy="773" r="4.5" fill="#000"/>
+<text x="736" y="780" font-size="21">Usage Monitoring and Resource Adequacy</text>
+<text x="736" y="809" font-size="21">Analysis (Minimum Five Resources per</text>
+<text x="736" y="838" font-size="21">Course, Outdated Resources)</text>
+<polygon points="1242,431.5 1297,431.5 1297,411.5 1338,449.5 1297,487.5 1297,467.5 1242,467.5" fill="#fff" stroke="#000" stroke-width="3"/>
+<rect x="1350" y="30" width="540" height="839" fill="#fff" stroke="#000" stroke-width="3"/>
+<rect x="1350" y="30" width="540" height="80" fill="#5aa0f0" stroke="#000" stroke-width="3"/>
+<text x="1620.0" y="83" font-size="38" font-weight="bold" text-anchor="middle">OUTPUT</text>
+<circle cx="1380" cy="143" r="4.5" fill="#000"/>
+<text x="1396" y="150" font-size="21">Role-Based Access to Protected PDFs and</text>
+<text x="1396" y="179" font-size="21">External Links</text>
+<circle cx="1380" cy="213" r="4.5" fill="#000"/>
+<text x="1396" y="220" font-size="21">Organized Digital Academic Resource</text>
+<text x="1396" y="249" font-size="21">Repository</text>
+<circle cx="1380" cy="283" r="4.5" fill="#000"/>
+<text x="1396" y="290" font-size="21">Relevant Search Results with</text>
+<text x="1396" y="319" font-size="21">Highlighted Keywords and Related</text>
+<text x="1396" y="348" font-size="21">Resources</text>
+<circle cx="1380" cy="382" r="4.5" fill="#000"/>
+<text x="1396" y="389" font-size="21">Recommended for You and Continue</text>
+<text x="1396" y="418" font-size="21">Reading</text>
+<circle cx="1380" cy="452" r="4.5" fill="#000"/>
+<text x="1396" y="459" font-size="21">Recommendation Status and History</text>
+<circle cx="1380" cy="493" r="4.5" fill="#000"/>
+<text x="1396" y="500" font-size="21">Acquired Resources Added to the</text>
+<text x="1396" y="529" font-size="21">Repository</text>
+<circle cx="1380" cy="563" r="4.5" fill="#000"/>
+<text x="1396" y="570" font-size="21">Class Resource Lists</text>
+<circle cx="1380" cy="604" r="4.5" fill="#000"/>
+<text x="1396" y="611" font-size="21">Announcements and Notifications</text>
+<circle cx="1380" cy="645" r="4.5" fill="#000"/>
+<text x="1396" y="652" font-size="21">Monitoring Reports (Resource Adequacy,</text>
+<text x="1396" y="681" font-size="21">Usage by Role, Frequently Accessed</text>
+<text x="1396" y="710" font-size="21">Resources) with CSV Export and Print</text>
+</svg>
